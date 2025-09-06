@@ -1,16 +1,24 @@
 import os
 os. system ("cls")
 
-n_1: float(input("digite um numéro: "))
-n_2: float(input("digite um numéro: "))
+A = int(input("digite um numéro: "))
+B = int(input("digite um numéro: "))
 
 operacao = str(input("digite a operação desejada +, -, *, / : "))
 
-soma = (n_1 + n_2)
-subtracao = (n_1 - n_2)
-divisao = (n_1 / n_2)
-mutplicacao = (n_1 * n_2)
+soma = (A+B)
+subtracao = (A-B)
+divisao = (A/B)
+mutiplicacao = (A*B)
 
 match operacao: 
-    case "+"
-        print (f"o resultado da soma :")
+    case "+":
+        print (f"o resultado da soma: {soma}")
+    case "-": 
+        print (f"o resultado da subtração: {subtracao} ")
+    case "*":
+        print(f"o resultado e mutiplicação:  {mutiplicacao}")
+    case "/":
+        print(f"o resultado da divisão : {divisao}")
+    case "_":
+        print("opereção invalida")

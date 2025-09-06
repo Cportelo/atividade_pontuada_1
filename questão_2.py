@@ -2,13 +2,13 @@ import os
 os. system ("cls")
 
 nome =str(input("Digite o nome: "))
-sexo =str(input("Digite o sexo (m/f: "))
-estado_civil = str (input("Digite o estado civil: "))
+sexo =str(input("Digite o sexo (M/F: "))
+estado_civil = str (input("Digite o estado civil: ")).lower()
 
 
 tempo_casada = None
 
-if sexo == "f" and estado_civil == "Casada":
+if  sexo.lower() == "f" and estado_civil == "Casada":
     tempo_casada = int(input("Digite tempo de casada ( em anos ):"))
 
 print("\n---- Dados do Usuário --- ")
