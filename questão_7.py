@@ -8,7 +8,7 @@ preco_unitario = float(input("Digite o preço unitário (R$): "))
 
 total = quantidade * preco_unitario
 
-# Determinação do desconto
+
 if quantidade <= 5:
     desconto_percentual = 2
 elif quantidade <= 10:
